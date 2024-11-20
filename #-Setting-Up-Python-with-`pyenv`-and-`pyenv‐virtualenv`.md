@@ -1,5 +1,3 @@
-# Setting Up Python with `pyenv` and `pyenv-virtualenv`
-
 This guide walks you through the steps to set up Python and manage virtual environments using `pyenv` and `pyenv-virtualenv` on **macOS** and **Linux**.
 
 ---
