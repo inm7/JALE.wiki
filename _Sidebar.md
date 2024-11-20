@@ -1,4 +1,4 @@
-# JaLE Wiki
+# JALE Wiki
 
 - [Home](Home)
 - **Setup**
