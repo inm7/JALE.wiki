@@ -5,3 +5,5 @@ JALE will require you to have a project folder somewhere containing three sepera
 3. Yaml config file (specifying project folder path, filenames and ALE parameters)
 
 To download an example project folder please click [here](https://raw.githubusercontent.com/LenFrahm/JALE/master/JALE/assets/examples.zip).
+
+When filling out the files with your own data please make sure to follow the instructions provided in the following wiki pages. The algorithm is very sensitive to mistakes made in these files and even though there are a lot of failsafes and checks included we cannot catch all mistakes.
