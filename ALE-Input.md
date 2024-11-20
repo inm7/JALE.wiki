@@ -1,5 +1,4 @@
-ALE
-This wiki page will guide you through the process of setting up and running an ALE meta-analysis.
+This wiki page will guide you through the process of setting up an ALE meta-analysis.
 
 First we need to set up two excel files that will serve as input for all following steps:
 
