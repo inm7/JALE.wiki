@@ -18,11 +18,11 @@ Please use the following format / syntax:
 
 3rd column onwards: Specify the analysis by tags.
 
-+ALL -> Include the entire set of experiments in that matfile
-+Tag -> Include only those experiments that have the respective label
-+Tag1 +Tag2 -> Conjunction, includes only experiments that have both labels
-+Tag1 +Tag2 ? -> Logical ‘OR’, includes experiments that have either label
--Tag -> Exclude experiments that have the respective label
-$VOI -> additionally to the voxel-wise analysis perform VOI analysis for the specified VOI [full path/filename, binary mask]. Multiple VOIs can be entered after each other and are evaluated at the same time. Furthermore an atlas can be added and a ROI analysis will be run for each distinct region specified in the atlas
+- +ALL -> Include the entire set of experiments in that matfile
+- +Tag -> Include only those experiments that have the respective label
+- +Tag1 +Tag2 -> Conjunction, includes only experiments that have both labels
+- +Tag1 +Tag2 ? -> Logical ‘OR’, includes experiments that have either label
+- -Tag -> Exclude experiments that have the respective label
+- $VOI -> additionally to the voxel-wise analysis perform VOI analysis for the specified VOI [full path/filename, binary mask]. Multiple VOIs can be entered after each other and are evaluated at the same time. Furthermore an atlas can be added and a ROI analysis will be run for each distinct region specified in the atlas
 
 
