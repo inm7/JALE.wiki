@@ -1,4 +1,4 @@
-This wiki page
+This wiki page explains the format of the analysis info excel file.
 
 Please use the following format / syntax:
 
