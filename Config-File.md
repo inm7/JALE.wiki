@@ -29,7 +29,7 @@ Below is the YAML template for your project. Copy this content into your file:
 # Project Folder
 project:
   # Path to the project directory
-  path: "/Users/lfrahm/Code/ALE/ale_py_test"
+  path: "/path/to/your/project/folder"
   # Name of file containing analysis information
   analysis_info: "analysis_info.xlsx"
   # Name of file containing experiment information
