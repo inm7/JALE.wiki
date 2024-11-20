@@ -4,10 +4,10 @@
 - **Setup**
   - [Installing Python](Installing-Python)
   - [Installing JALE](Installing-JALE)
-- **JALE**
   - [Analysis Info File](Analysis-Info-File)
   - [Experiment Info File](Experiment-Info-File)
   - [Config File](Config-File)
+- **Running JALE**
 - **Troubleshooting**
   - [Common Errors](Common-Errors)
   - [FAQ](FAQ)
