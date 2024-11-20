@@ -4,6 +4,7 @@
 - **Setup**
   - [Installing Python](Installing-Python)
   - [Installing JALE](Installing-JALE)
+- **Project Folder**
   - [Analysis Info File](Analysis-Info-File)
   - [Experiment Info File](Experiment-Info-File)
   - [Config File](Config-File)
