@@ -1,10 +1,8 @@
-# Python Project Wiki
+# JaLE Wiki
 
 - [Home](Home)
 - **Setup**
-  - [Installing Python](Installing-Python)
-  - [Using pyenv](Using-pyenv)
-  - [Virtual Environments](Virtual-Environments)
+  - [Installing Python](Installing Python)
 - **Guides**
   - [Basic Usage](Basic-Usage)
   - [Advanced Features](Advanced-Features)
