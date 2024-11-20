@@ -2,9 +2,9 @@
 
 - [Home](Home)
 - **Setup**
-  - [Installing Python](Installing Python)
-- **Guides**
-  - [Basic Usage](Basic-Usage)
+  - [Installing Python](Installing-Python)
+- **JALE**
+  - [ALE Input](ALE-Input)
   - [Advanced Features](Advanced-Features)
   - [Best Practices](Best-Practices)
 - **Troubleshooting**
