@@ -1,6 +1,6 @@
 # How to Create a YAML Configuration File for Your Project
 
-This guide provides step-by-step instructions on how to create a YAML file for configuring your project. YAML (YAML Ain't Markup Language) is a human-readable format commonly used for configuration files.
+This guide provides step-by-step instructions on how to create a YAML file for configuring your ALE analysis. YAML (YAML Ain't Markup Language) is a human-readable format commonly used for configuration files.
 
 ---
 
@@ -69,3 +69,8 @@ clustering_parameters:
   null_iterations: 1000 # Default: 1000
   nprocesses: 2 # Default: 2
 # DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT
+
+
+## Step 4: Save the File
+
+After pasting the content, save the file with the name config.yaml.
