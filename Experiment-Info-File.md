@@ -1,6 +1,5 @@
 This wiki page will explain the format of the experiment info excel file and how to download an example file.
 
-1. Experiment information
 Please use the following format / syntax:
 
 - The spreadsheet should have a title row following the example picture
