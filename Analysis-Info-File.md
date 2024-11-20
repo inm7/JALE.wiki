@@ -6,12 +6,14 @@ Please use the following format / syntax:
 
 1st column:
 
-M denotes main effect
-P denotes probabilistic / subsampled / CV'd ALE
-Need to specify the desired N after the P, e.g. P17
-C denotes contrast (this line and the following are contrasted against each other). If the respective main effects in the two lines [e.g. 3 and 4] are not yet computed, they will be evaluated
-B denotes balanced contrast. This way both analysis will be based on the same N. (Option to specify the desired N after the B, e.g. B17)
-Option to specify the desired N after the B, e.g. B17. If no N is provided N will be equal to the smaller analysis N - 2 or the mean between the smaller analysis N and 17 depending on which is smaller.
+- M denotes main effect
+- P denotes probabilistic / subsampled / CV'd ALE
+  - Need to specify the desired N after the P, e.g. P17
+- C denotes contrast (this line and the following are contrasted against each other). If the respective main effects in the two lines [e.g. 3 and 4] are not yet computed, they will be evaluated
+- B denotes balanced contrast. This way both analysis will be based on the same N. (Option to specify the desired N after the B, e.g. B17)
+  - Option to specify the desired N after the B, e.g. B17. If no N is provided N will be equal to the smaller analysis N - 2 or the mean 
+    between the smaller analysis N and 17 depending on which is smaller.
+
 2nd column: Titel of the effect. Ideally avoid spaces and non file-name characters. When (re-) entering a title as part of a contrast, please keep naming/spelling consistent otherwise the “old” main effect is not recognized
 
 3rd column onwards: Specify the analysis by tags.
