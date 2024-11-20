@@ -3,6 +3,7 @@
 - [Home](Home)
 - **Setup**
   - [Installing Python](Installing-Python)
+  - [Installing JALE](Installing-JALE)
 - **JALE**
   - [Analysis Info File](Analysis-Info-File)
   - [Experiment Info File](Experiment-Info-File)
