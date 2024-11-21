@@ -1,4 +1,4 @@
-# Contribution File Structure:
+# Contribution File Structure
 
 The `contribution` function generates a `.txt` file for each thresholding technique (vFWE, cFWE, TFCE) containing detailed information about the contribution of individual experiments and tasks to significant clusters identified in the meta-analysis. Below is the detailed structure of the output:
 
