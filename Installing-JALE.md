@@ -8,4 +8,4 @@ To install JALE you only need a single command:
 pip install JALE
 ```
 
-This should set in motion a flurry of download and installation processes
+This should set in motion a flurry of download and installation processes.
