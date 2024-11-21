@@ -15,6 +15,64 @@ If everything is working correctly your output should look something like this:
 
 JALE will create two new folders in your project folder:
 
-- Results folder
+## Results folder
+
+This folder will contain all relevant resulting files from your ALE analyses
+
+```
+<base_path>/
+├── Results/
+│   ├── MainEffect/
+│   │   ├── Full/
+│   │   │   ├── Volumes/
+│   │   │   ├── Foci/
+│   │   │   ├── Contribution/
+│   │   │   └── NullDistributions/
+│   │   ├── CV/
+│   │   │   ├── Volumes/
+│   │   │   └── NullDistributions/
+│   │   └── ROI/
+│   ├── Contrast/
+│   │   ├── Full/
+│   │   │   ├── NullDistributions/
+│   │   │   └── Conjunctions/
+│   │   └── Balanced/
+│   │       ├── NullDistributions/
+│   │       └── Conjunctions/
+│   └── MA_Clustering/
+├── logs/
+```
+
+---
+
+## **Folder Details**
+
+### **Base Folder: `<base_path>`**
+The root directory where the folder structure is created. You specify this path when calling the `folder_setup` function.
+
+---
+
+### **Subfolders in `Results/`**
+
+#### **`Results/MainEffect/`**
+- **`Full/`**:
+  - `Volumes/`: Stores volume-related data for the MainEffect analysis.
+  - `Foci/`: Contains data related to foci used in the analysis.
+  - `Contribution/`: Holds contribution files for MainEffect results.
+  - `NullDistributions/`: Stores null distributions for statistical validation.
+- **`CV/`**:
+  - `Volumes/`: Stores cross-validation volume data.
+  - `NullDistributions/`: Contains null distributions for the cross-validation analysis.
+- **`ROI/`**:
+  - This folder stores region-of-interest-specific data for MainEffect analysis.
+
+#### **`Results/Contrast/`**
+- **`Full/`**:
+  - `NullDistributions/`: Stores null distributions for the full contrast analysis.
+  - `Conjunctions/`: Contains conjunction-related data for the full contrast analysis.
+- **`Balanced/`**:
+  - `NullDistributions/`: Stores null distributions for the balanced contrast analysis.
+  - `Conjunctions/`: Contains conjunction-related data for the balanced contrast analysis.
+
 - logs folder
   
