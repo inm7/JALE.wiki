@@ -1,7 +1,7 @@
 # JALE Wiki
 
 - [Home](Home)
-- **Setup**
+- [**Setup**](Setup)
   - [Installing Python](Installing-Python)
   - [Installing JALE](Installing-JALE)
 - [**Project Folder**](Project-Folder)
