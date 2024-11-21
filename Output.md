@@ -56,6 +56,9 @@ This folder will contain all relevant resulting files from your ALE analyses
   - `NullDistributions/`: Stores null distributions for the balanced contrast analysis.
   - `Conjunctions/`: Contains conjunction-related data for the balanced contrast analysis.
 
+#### **`Results/MA_clustering/`**
+- Stores results for MA Clustering analyses
+
 
 ## Logs folder
 
