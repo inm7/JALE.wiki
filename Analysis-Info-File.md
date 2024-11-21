@@ -4,7 +4,7 @@ Please use the following format / syntax:
 
 ![image](https://github.com/user-attachments/assets/c1c81ee1-bcf9-4080-a4d7-0f8300d7a707)
 
-1st column:
+## 1st column - Type of Analysis:
 
 - M denotes main effect
 - P denotes probabilistic / subsampled / CV'd ALE
@@ -16,9 +16,10 @@ Please use the following format / syntax:
 
 - Cluster denotes hierarchical MA clustering [Reference](https://www.nature.com/articles/s41598-022-08909-3)
 
-2nd column: Titel of the effect. Ideally avoid spaces and non file-name characters. When (re-) entering a title as part of a contrast, please keep naming/spelling consistent otherwise the “old” main effect is not recognized
+## 2nd column - Name of the Analysis:
+- Ideally avoid spaces and non file-name characters. When (re-) entering a title as part of a contrast, please keep naming/spelling consistent otherwise the “old” main effect is not recognized
 
-3rd column onwards: Specify the analysis by tags.
+## 3rd column onwards - Tags:
 
 - +ALL -> Include the entire set of experiments in that matfile
 - +Tag -> Include only those experiments that have the respective label
