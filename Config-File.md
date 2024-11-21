@@ -49,13 +49,13 @@ parameters:
   # Preliminary cluster forming threshold used in cluster-level family wise error correction
   cluster_forming_threshold: 0.001 # Default: 0.001
   # Iterations used for monte-carlo based multiple comparison correction 
-  monte_carlo_iterations: 50 # Default: 5000
+  monte_carlo_iterations: 5000 # Default: 5000
   # Iterations used in classic contrast algorithm
-  contrast_permutations: 100 # Default: 2500
+  contrast_permutations: 2500 # Default: 2500
   # Sub-Iterations used in balanced contrast algorithm
-  difference_iterations: 50 # Default: 1000
+  difference_iterations: 1000 # Default: 1000
   # N subsamples calculated for probabilistic ALE algorithm
-  subsample_n: 250 # Default: 2500
+  subsample_n: 2500 # Default: 2500
   # Number of parallel processes used for many different steps in the ALE algorithm - maximum depends on your machine
   nprocesses: 2 # Default: 2
 # DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT
