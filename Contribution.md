@@ -1,6 +1,6 @@
-# Output File Structure: Contribution Analysis
+# Contribution File Structure:
 
-The `contribution` function generates a `.txt` file containing detailed information about the contribution of individual experiments and tasks to significant clusters identified in the meta-analysis. Below is the detailed structure of the output:
+The `contribution` function generates a `.txt` file for each thresholding technique (vFWE, cFWE, TFCE) containing detailed information about the contribution of individual experiments and tasks to significant clusters identified in the meta-analysis. Below is the detailed structure of the output:
 
 ---
 
@@ -24,8 +24,6 @@ MetaAnalysis1: 10 experiments; 500 unique subjects (average of 50.0 per experime
 ---
 
 ## **2. Correction Method-Specific Results**
-
-For each correction method (`TFCE`, `vFWE`, or `cFWE`), the function writes the following:
 
 ### **a. Cluster Summary**
 - A list of significant clusters detected in the meta-analysis for the given correction method.
@@ -99,9 +97,8 @@ Task Contributions:
 Task1          0.250   15.5   30.00
 Task2          0.150   10.0   25.00
 
-No significant clusters in vFWE!
 
-Cluster 1: 15 voxels [Center: -15/25/35]
+Cluster 2: 15 voxels [Center: -15/25/35]
 
 Study3        0.105   11.0   22.00   40.00   (30)
 Study4        0.080    8.5   18.00   35.00   (25)
