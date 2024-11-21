@@ -8,7 +8,7 @@
   - [Analysis Info File](Analysis-Info-File)
   - [Experiment Info File](Experiment-Info-File)
   - [Config File](Config-File)
-- **Running JALE**
+- [**Running JALE**](Running-Jale)
 - **Troubleshooting**
   - [Common Errors](Common-Errors)
   - [FAQ](FAQ)
