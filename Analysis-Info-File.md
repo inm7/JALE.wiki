@@ -14,6 +14,8 @@ Please use the following format / syntax:
   - Option to specify the desired N after the B, e.g. B17. If no N is provided N will be equal to the smaller analysis N - 2 or the mean 
     between the smaller analysis N and 17 depending on which is smaller.
 
+- Cluster denotes hierarchical MA clustering [Reference](https://www.nature.com/articles/s41598-022-08909-3)
+
 2nd column: Titel of the effect. Ideally avoid spaces and non file-name characters. When (re-) entering a title as part of a contrast, please keep naming/spelling consistent otherwise the “old” main effect is not recognized
 
 3rd column onwards: Specify the analysis by tags.
