@@ -47,24 +47,17 @@ This folder will contain all relevant resulting files from your ALE analyses
 
 ## **Folder Details**
 
-### **Base Folder: `<base_path>`**
-The root directory where the folder structure is created. You specify this path when calling the `folder_setup` function.
-
----
-
-### **Subfolders in `Results/`**
-
 #### **`Results/MainEffect/`**
 - **`Full/`**:
-  - `Volumes/`: Stores volume-related data for the MainEffect analysis.
-  - `Foci/`: Contains data related to foci used in the analysis.
-  - `Contribution/`: Holds contribution files for MainEffect results.
-  - `NullDistributions/`: Stores null distributions for statistical validation.
+  - `Volumes/`: Stores thresholded and unthresholded Nifti-Files for all relevant statistics (ALE, Z, TFCE).
+  - `Foci/`: Contains Nifti-Files showing all included Foci.
+  - `Contribution/`: Holds contribution files for MainEffect results. These contribution files allow for detailed analysis of significant clusters of convergence. Please see the [Contribution](Contribution) wiki page for more information on the structure of this file.
+  - `NullDistributions/`: Stores null distributions computed by non-linear histogram integration and monte-carlo simulation. These are not human readable and only used to allow for quicker recomputation of an effect.
 - **`CV/`**:
-  - `Volumes/`: Stores cross-validation volume data.
-  - `NullDistributions/`: Contains null distributions for the cross-validation analysis.
+  - `Volumes/`: Stores the averaged ALE maps for each probabilistic ALE analyses.
+  - `NullDistributions/`: Contains null distributions for the probabilistc ALE. These are not human readable and only used to allow for quicker recomputation of an effect.
 - **`ROI/`**:
-  - This folder stores region-of-interest-specific data for MainEffect analysis.
+  - This folder stores output for ROI ALE analysis.
 
 #### **`Results/Contrast/`**
 - **`Full/`**:
