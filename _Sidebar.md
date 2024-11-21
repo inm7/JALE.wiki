@@ -10,7 +10,5 @@
   - [Config File](Config-File)
 - [**Running JALE**](Running-Jale)
   - [Output](Output)
-- **Troubleshooting**
-  - [Common Errors](Common-Errors)
-  - [FAQ](FAQ)
+    - [Contribution](Contribution)
 - [Contact](Contact)
