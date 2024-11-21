@@ -48,9 +48,11 @@ This folder will contain all relevant resulting files from your ALE analyses
 
 #### **`Results/Contrast/`**
 - **`Full/`**:
+  - Volumes containing the thresholded contrasts results are stored in this folder.
   - `NullDistributions/`: Stores null distributions for the full contrast analysis.
   - `Conjunctions/`: Contains conjunction-related data for the full contrast analysis.
 - **`Balanced/`**:
+  - Volumes containing the thresholded contrasts results are stored in this folder.
   - `NullDistributions/`: Stores null distributions for the balanced contrast analysis.
   - `Conjunctions/`: Contains conjunction-related data for the balanced contrast analysis.
 
