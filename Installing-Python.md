@@ -17,6 +17,8 @@ Before you start, ensure you have the following installed:
   ```bash
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
   ```
+  Follow the instructions provided by the Homebrew installer to add `brew` to your path.
+
 
 - Install required dependencies:
   ```bash
