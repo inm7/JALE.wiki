@@ -60,7 +60,7 @@ Before you start, ensure you have the following installed:
    find ~/.zshrc
    ```
 
-   Most likely one of these commands will output a path and the other an error. Please run the command corresponding to your shell configuration file.
+   Most likely one of these commands will output a path and the other an error. In the next step please run the command corresponding to your shell configuration file.
 
 2. Add the following lines to your shell configuration file (`~/.bashrc`, `~/.zshrc`, etc.):
 
