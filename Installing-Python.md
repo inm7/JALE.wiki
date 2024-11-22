@@ -50,13 +50,32 @@ Before you start, ensure you have the following installed:
    wget -qO- https://pyenv.run | bash
    ```
 
+2. Find out which configuration file your shell is loading. Most of the time its either `~/.bashrc` or `~/.zshrc`.
+
+   ```bash
+   find ~/.bashrc
+   ```
+
+   ```bash
+   find ~/.zshrc
+   ```
+
+   Most likely one of these commands will output a path and the other an error. Please run the command corresponding to your shell configuration file.
+
 2. Add the following lines to your shell configuration file (`~/.bashrc`, `~/.zshrc`, etc.):
 
    ```bash
-   export PYENV_ROOT="$HOME/.pyenv"
-   command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"
-   eval "$(pyenv init --path)"
-   eval "$(pyenv init -)"
+   echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+   echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+   echo 'eval "$(pyenv init --path)"' >> ~/.bashrc
+   echo 'eval "$(pyenv init -)"' >> ~/.bashrc
+   ```
+
+   ```bash
+   echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+   echo 'command -v pyenv >/dev/null || export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.zshrc
+   echo 'eval "$(pyenv init --path)"' >> ~/.zshrc
+   echo 'eval "$(pyenv init -)"' >> ~/.zshrc
    ```
 
 3. Reload your shell:
