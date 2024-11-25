@@ -24,7 +24,10 @@ This folder will contain all relevant resulting files from your ALE analyses
 │   │   └── Figures/
 │   ├── BalancedContrast/
 │   │   ├── Volumes/
-│   │   ├
+│   │   ├── NullDistributions/
+│   │   └── Figures/
+│   └── MA_Clustering/
+├── logs/
 ```
 
 ---
