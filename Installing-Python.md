@@ -140,7 +140,8 @@ Before you start, ensure you have the following installed:
    pyenv global <env-name>
    ```
 
-You are now ready to install JALE.
+
+### You are now ready to install JALE.
 
 ---
 ---
