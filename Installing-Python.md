@@ -120,7 +120,7 @@ Before you start, ensure you have the following installed:
 
 ---
 
-## Step 3: Install Python Version and Virtualenvironment
+## Step 3: Install a Python Version and setup a virtual environment
 
 1. Install Python Version 3.11
 
@@ -140,9 +140,12 @@ Before you start, ensure you have the following installed:
    pyenv global <env-name>
    ```
 
+You are now ready to install JALE.
+
+---
 ---
 
-## Useful pyenv commands
+### Useful pyenv commands
 
 - List all available Python versions:
 
