@@ -21,7 +21,7 @@ Please use the following format / syntax:
     between the smaller analysis N and 17 depending on which is smaller.
 
 - 'Cluster': 
-  - hierarchical MA clustering as performed here [Reference](https://www.nature.com/articles/s41598-022-08909-3)
+  - Hierarchical MA clustering as performed here: [Reference](https://www.nature.com/articles/s41598-022-08909-3).
 
 ## 2nd column - Name of the Analysis:
 - Ideally avoid spaces and non file-name characters
