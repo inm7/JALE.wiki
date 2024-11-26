@@ -6,14 +6,16 @@ This guide walks you through the steps to set up Python and manage virtual envir
 
 Before you start, ensure you have the following installed:
 
-### Common Requirements (macOS and Linux)
-
-- **Git**: Required for installing `pyenv`.
-- **curl or wget**: Used to fetch the installation script.
-
 ### macOS
 
-- **Homebrew**: Install Homebrew if not already installed:
+- **Homebrew**:
+  
+  Check if Homebrew is already installed:
+  ```bash
+  brew
+  ```
+ 
+  If this throws an error: 
   ```bash
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
   ```
@@ -22,7 +24,7 @@ Before you start, ensure you have the following installed:
 
 - Install required dependencies:
   ```bash
-  brew install openssl readline sqlite3 xz zlib tcl-tk git
+  brew install openssl readline sqlite3 xz zlib tcl-tk git libomp
   ```
 
 ### Linux (Debian/Ubuntu-based systems)
@@ -52,17 +54,13 @@ Before you start, ensure you have the following installed:
    wget -qO- https://pyenv.run | bash
    ```
 
-2. Find out which configuration file your shell is loading. Most of the time its either `~/.bashrc` or `~/.zshrc`.
+2. Find out which configuration file your shell is loading. Most common: `~/.bashrc`, `~/.zshrc` or `~/.bash_profile`.
 
+   e.g.
    ```bash
    find ~/.bashrc
    ```
 
-   ```bash
-   find ~/.zshrc
-   ```
-
-   Most likely one of these commands will output a path and the other an error.
 
 2. Run the command corresponding to your shell configuration file. (`~/.bashrc`, `~/.zshrc`, etc.):
 
@@ -122,15 +120,37 @@ Before you start, ensure you have the following installed:
 
 ---
 
-## Step 3: Install Python Versions
+## Step 3: Install Python Version and Virtualenvironment
 
-1. List all available Python versions:
+1. Install Python Version 3.11
+
+   ```bash
+   pyenv install 3.11
+   ```
+
+3. Create a virtual environment with a name of your choice:
+
+   ```bash
+   pyenv virtualenv 3.11 <env-name>
+   ```
+
+4. Set the virtual environment as the global Python Environment:
+
+   ```bash
+   pyenv global <env-name>
+   ```
+
+---
+
+## Useful pyenv commands
+
+- List all available Python versions:
 
    ```bash
    pyenv install --list
    ```
 
-2. Install a specific Python version:
+- Install a specific Python version:
 
    ```bash
    pyenv install <version>
@@ -142,7 +162,7 @@ Before you start, ensure you have the following installed:
    pyenv install 3.11.5
    ```
 
-3. Set the global Python version:
+- Set the global Python version:
 
    ```bash
    pyenv global <version>
@@ -154,17 +174,19 @@ Before you start, ensure you have the following installed:
    pyenv global 3.11.5
    ```
 
-4. Verify the installed Python version:
+- Verify the installed Python version:
 
    ```bash
    python --version
    ```
 
----
+- Check all installed Python versions:
 
-## Step 4: Create and Use Virtual Environments
+   ```bash
+   pyenv versions
+   ```
 
-1. Create a virtual environment:
+- Create a virtual environment:
 
    ```bash
    pyenv virtualenv <python-version> <env-name>
@@ -176,7 +198,7 @@ Before you start, ensure you have the following installed:
    pyenv virtualenv 3.11.5 myenv
    ```
 
-2. Activate the virtual environment:
+- Activate the virtual environment:
 
    ```bash
    pyenv activate <env-name>
@@ -188,29 +210,19 @@ Before you start, ensure you have the following installed:
    pyenv activate myenv
    ```
 
-3. Deactivate the virtual environment:
+- Deactivate the virtual environment:
 
    ```bash
    pyenv deactivate
    ```
 
-4. List all virtual environments:
+- List all virtual environments:
 
    ```bash
    pyenv virtualenvs
    ```
 
-5. Remove a virtual environment:
-
-   ```bash
-   pyenv uninstall <env-name>
-   ```
-
----
-
-## Step 5: Using Local Python Versions and Virtual Environments
-
-1. Set a local Python version or virtual environment for a specific project directory:
+- Set a local Python version or virtual environment for a specific project directory:
 
    ```bash
    pyenv local <version-or-env>
@@ -222,17 +234,17 @@ Before you start, ensure you have the following installed:
    pyenv local myenv
    ```
 
-2. This creates a `.python-version` file in the directory, which `pyenv` uses to determine the Python version or environment.
+- Remove a virtual environment:
+
+   ```bash
+   pyenv uninstall <env-name>
+   ```
 
 ---
 
 ## Troubleshooting
 
 ### macOS Specific Issues
-- If you encounter build issues, ensure the following are installed via Homebrew:
-  ```bash
-  brew install openssl readline sqlite3 xz zlib
-  ```
 
 - If you use macOS with M1/M2 chips, consider setting additional flags when installing Python:
   ```bash
@@ -243,7 +255,3 @@ Before you start, ensure you have the following installed:
 
 ### Linux Specific Issues
 - If you encounter build issues while installing Python, ensure all required dependencies (listed in prerequisites) are installed.
-
----
-
-With this setup, you can easily manage multiple Python versions and virtual environments for your projects. 🎉
