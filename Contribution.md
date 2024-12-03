@@ -42,7 +42,7 @@ Cluster 1: 25 voxels [Center: -10/20/30]
   - **Article Name**: The publication or study name.
   - **Metrics**:
     - **Sum of Activations**: Total activation within the cluster.
-    - **Average Contribution**: Average ALE contribution per voxel in the cluster.
+    - **Average voxel-wise Contribution**: Average ALE contribution per voxel in the cluster.
     - **Proportional Contribution**: Overall percentagewise contribution, normalized.
     - **Max Contribution**: Maximum contribution to the cluster activation, normalized.
   - **Number of Subjects**: Total subjects in the experiment.
@@ -58,7 +58,7 @@ Study2        0.095   10.5   20.00   45.00   (35)
   - **Task Name**: Name of the task.
   - **Metrics**:
     - **Sum of Activations**: Total activation within the cluster.
-    - **% Contribution**: Sum of average ALE contribution per voxel in the cluster.
+    - **Average voxel-wise Contribution**: Sum of average ALE contribution per voxel in the cluster.
     - **Proportional Contribution**: Overall percentagewise contribution, normalized.
 
 ### Example:
