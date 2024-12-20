@@ -28,8 +28,6 @@ Below is the YAML template for your project. Copy this content into your file:
 ```yaml
 # Project Folder
 project:
-  # Path to the project directory
-  path: "/path/to/your/project/folder"
   # Name of file containing analysis information
   analysis_info: "analysis_info.xlsx"
   # Name of file containing experiment information
