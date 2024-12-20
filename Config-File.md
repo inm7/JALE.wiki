@@ -73,4 +73,4 @@ clustering_parameters:
 
 ## Step 4: Save the File
 
-After pasting the content, enter the path to your project folder, change the names of your experiment and analysis info file and save the file with the name config.yaml.
+After pasting the content change the names of your experiment and analysis info file and save the file with the name config.yaml.
