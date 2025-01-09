@@ -28,18 +28,20 @@ Below is the YAML template for your project. Copy this content into your file:
 ```yaml
 # Project Folder
 project:
-  # Name of file containing analysis information
   analysis_info: "analysis_info.xlsx"
-  # Name of file containing experiment information
   experiment_info: "experiment_info.xlsx"
+
+
 
 # ALE Parameters
 # DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT!
 parameters:
   # TFCE is a method for multiple comparison correction (Frahm et al., 2022)
-  tfce_enabled: False
+  tfce_enabled: True
   # If enabled uses xgboost models to predict cutoffs instead of monte carlo simulation (Frahm et al., 2024)
   cutoff_predict_enabled: True
+  # If enabled pools multiple experiments from same paper into one experiment; Default: False
+  pool_experiments: False
   # if enabled ALE map (and therefore all following maps) will be masked by ICBM 10% GM mask
   gm_masking: True
   # Size of bins used in MA histogram
@@ -49,15 +51,15 @@ parameters:
   # Preliminary cluster forming threshold used in cluster-level family wise error correction
   cluster_forming_threshold: 0.001 # Default: 0.001
   # Iterations used for monte-carlo based multiple comparison correction 
-  monte_carlo_iterations: 5000 # Default: 5000
+  monte_carlo_iterations: 100 # Default: 5000
   # Iterations used in classic contrast algorithm
   contrast_permutations: 2500 # Default: 2500
   # Sub-Iterations used in balanced contrast algorithm
-  difference_iterations: 1000 # Default: 1000
+  difference_iterations: 100 # Default: 1000
   # N subsamples calculated for probabilistic ALE algorithm
   subsample_n: 2500 # Default: 2500
-  # Number of parallel processes used for many different steps in the ALE algorithm - maximum depends on your machine
-  nprocesses: 2 # Default: 2
+  # Number of parallel processes used for many different steps in the ALE algorith - maximum depends on your machine
+  nprocesses: 4 # Default: 2
 # DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT
 
 # MA_Clustering Parameters
@@ -65,9 +67,11 @@ parameters:
 clustering_parameters:
   max_clusters: 10 # Default: 10
   subsample_fraction: 0.9 # Default: 0.9
-  sampling_iterations: 1000 # Default: 1000
-  null_iterations: 1000 # Default: 1000
-  nprocesses: 2 # Default: 2
+  sampling_iterations: 50 # Default: 1000
+  null_iterations: 50 # Default: 1000
+  correlation_type: "spearman" # Default: "spearman"; Options: "spearman", "pearson"
+  clustering_method: "hierarchical" # Default: "hierarchical"; Options: "hierarchical", "k-means"
+  linkage_method: "complete" # Default: "complete"; Options: "complete", "average"
 # DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT
 ```
 
