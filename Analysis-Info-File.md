@@ -26,6 +26,7 @@ Please use the following format / syntax:
 ## 2nd column - Name of the Analysis:
 - Ideally avoid spaces and non file-name characters
 - When (re-) entering a title as part of a contrast, please keep naming/spelling consistent otherwise the “old” main effect is not recognized
+- Names for seperate analyses need to be distinctly different. Otherwise the program will think the analysis was already run and conclude prematurely
 
 ## 3rd column onwards - Tags:
 
