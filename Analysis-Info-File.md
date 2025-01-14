@@ -8,12 +8,12 @@ Please use the following format / syntax:
 
 - 'M': 
   - Standard ALE / Main Effect
-- 'P':
-  - probabilistic / subsampled / CV'd ALE
-  - Need to specify the desired N after the P, e.g. P17
 - 'C':
   - Standard contrast (this line and the following are contrasted against each other)
   - If the respective main effects in the two lines [e.g. 3 and 4] are not yet computed, they will be evaluated
+- 'P':
+  - probabilistic / subsampled / CV'd ALE
+  - Need to specify the desired N after the P, e.g. P17
 - 'B':
   - Balanced contrast
   - Both analysis will be based on the same N
@@ -37,6 +37,5 @@ The tags are used following a simple logic:
 - +Tag1 +Tag2 -> Conjunction, includes only experiments that have both labels
 - +Tag1 +Tag2 ? -> Logical ‘OR’, includes experiments that have either label
 - -Tag -> Exclude experiments that have the respective label
-- $VOI -> additionally to the voxel-wise analysis perform VOI analysis for the specified VOI [full path/filename, binary mask]. Multiple VOIs can be entered after each other and are evaluated at the same time. Furthermore an atlas can be added and a ROI analysis will be run for each distinct region specified in the atlas
 
 
