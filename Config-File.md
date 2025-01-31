@@ -71,7 +71,7 @@ clustering_parameters:
   null_iterations: 50 # Default: 1000
   correlation_type: "spearman" # Default: "spearman"; Options: "spearman", "pearson"
   clustering_method: "hierarchical" # Default: "hierarchical"; Options: "hierarchical", "k-means"
-  linkage_method: "complete" # Default: "complete"; Options: "complete", "average"
+  linkage_method: "complete" # Default: "complete"; Options: "complete", "average", "ward
 # DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT
 ```
 
