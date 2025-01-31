@@ -2,7 +2,8 @@ This wiki page explains the format of the analysis info excel file.
 
 Please use the following format / syntax:
 
-![image](https://github.com/user-attachments/assets/48358a8d-c3eb-4a3f-93cb-17553f7108d7)
+![image](https://github.com/user-attachments/assets/a2311b93-8c7a-4351-9769-197fd96ede74)
+
 
 
 ## 1st column - Type of Analysis:
