@@ -2,18 +2,19 @@ This wiki page explains the format of the analysis info excel file.
 
 Please use the following format / syntax:
 
-![image](https://github.com/user-attachments/assets/c1c81ee1-bcf9-4080-a4d7-0f8300d7a707)
+![image](https://github.com/user-attachments/assets/48358a8d-c3eb-4a3f-93cb-17553f7108d7)
+
 
 ## 1st column - Type of Analysis:
 
 - 'M': 
   - Standard ALE / Main Effect
-- 'C':
-  - Standard contrast (this line and the following are contrasted against each other)
-  - If the respective main effects in the two lines [e.g. 3 and 4] are not yet computed, they will be evaluated
 - 'P':
   - probabilistic / subsampled / CV'd ALE
   - Need to specify the desired N after the P, e.g. P17
+- 'C':
+  - Standard contrast (this line and the following are contrasted against each other)
+  - If the respective main effects in the two lines [e.g. 3 and 4] are not yet computed, they will be evaluated
 - 'B':
   - Balanced contrast
   - Both analysis will be based on the same N
