@@ -1,4 +1,4 @@
-This wiki page will explain the format of the experiment info excel file and how to download an example file.
+This wiki page will explain the format of the experiment information excel file
 
 Please use the following format / syntax:
 
