@@ -120,7 +120,4 @@ These parameters control the settings for the Modeled Activation (MA) clustering
 ## Important Notes
 
 - **Modifying Parameters:** Changes to the `config.yml` file can significantly affect the outcome of your analyses. Only adjust these parameters if you fully understand their implications.
-- **Expert Settings:** Parameters labeled with **"DO NOT CHANGE THESE IF YOU ARE NOT AN ALE EXPERT!"** are critical for maintaining the integrity of the ALE analysis. Modifying them without a thorough understanding may lead to incorrect results.
 - **Further Reading:** For more detailed explanations and the latest updates, please refer to the ALE documentation and the cited publications (e.g., Frahm et al., 2022; Frahm et al., 2024).
-
-This configuration file is a core component of the ALE analysis pipeline. Proper configuration ensures reproducibility and accuracy in your meta-analyses. If you have any questions or need further assistance, please consult the project documentation or reach out to the maintainers.
