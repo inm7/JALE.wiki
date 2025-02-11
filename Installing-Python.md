@@ -58,7 +58,7 @@ Before you start, ensure you have the following installed:
 
    e.g.
    ```bash
-   find ~/.bashrc
+   echo $SHELL
    ```
 
 
