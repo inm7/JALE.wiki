@@ -141,7 +141,7 @@ Before you start, ensure you have the following installed:
    ```
 
 
-### You are now ready to install JALE.
+### You are now ready to install JALE. [Installing JALE](Installing-JALE)
 
 ---
 ---
