@@ -4,13 +4,15 @@ This guide walks you through the steps to set up Python and manage virtual envir
 
 ## Prerequisites
 
+Open your terminal
+
 Before you start, ensure you have the following installed:
 
 ### macOS
 
 - **Homebrew**:
   
-  Check if Homebrew is already installed:
+  Check if Homebrew is already installed by typing in your terminal:
   ```bash
   brew
   ```
@@ -120,7 +122,7 @@ Before you start, ensure you have the following installed:
 
 ---
 
-## Step 3: Install a Python Version and setup a virtual environment
+## Step 3: Install Python and setup a virtual environment
 
 1. Install Python Version 3.11
 
