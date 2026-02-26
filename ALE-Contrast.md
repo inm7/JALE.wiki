@@ -24,9 +24,8 @@ The **Standard ALE Contrast Algorithm** compares two datasets as they are, regar
 3. **Statistical Testing**:
    - Voxel-wise differences between the ALE maps of the two datasets are compared to the null distribution to identify significant effects.
 
-### **Key Characteristics**:
-- **Strength**: No false positives are introduced; the method is statistically robust. Quick to calculate.
-- **Limitation**: Larger datasets dominate the contrast, potentially masking subtle differences in smaller datasets.
+
+**Limitation**: Larger datasets dominate the contrast, potentially masking subtle differences in smaller datasets.
 
 ---
 
@@ -43,32 +42,13 @@ The **Balanced ALE Contrast Algorithm** addresses the size imbalance issue by us
 
 3. **Generate Null Distribution**:
    - A null distribution is created from null datasets of the same size as the subsamples.
-   - For each pair of null datasets we calculate subsample ALE difference maps and average.
+   - For each pair of null datasets subsample ALE difference maps are calculated and averaged.
 
 4. **Averaging Results**:
    - Average the differences across all subsamples and compare to null distribution to determine significant effects.
 
-### **Key Characteristics**:
-- **Strength**: Reduces the bias introduced by dataset size differences, making it more sensitive to subtle effects.
-- **Limitation**: Computationally way more expensive due to repeated subsampling.
+
+**Strength**: Reduces the bias introduced by dataset size differences, making it more sensitive to subtle effects.
+**Limitation**: Computationally way more expensive due to repeated subsampling.
 
 --- 
-
-## **Simulation Study**
-A simulation study compared these algorithms using datasets of 30 and 150 experiments with varying levels of spatial convergence (e.g., the number of experiments with similar peak coordinates). Key findings include:
-
-1. **Standard Contrast**:
-   - Showed robustness (no false positives) but was dominated by the larger dataset.
-   - Detected fewer significant effects in smaller datasets.
-
-2. **Balanced Contrast**:
-   - More sensitive to small differences, even in imbalanced datasets.
-   - Detected significant effects at the "true location" more frequently.
-
----
-
-## **Conclusion**
-- **Standard Contrast**: Valid and robust but less sensitive in detecting small differences. Useful when dataset sizes are comparable.
-- **Balanced Contrast**: Better suited for cases where dataset sizes differ significantly and small differences are expected.
-
-For meta-analyses involving large size differences, the **Balanced Contrast Algorithm** is recommended to minimize bias and enhance sensitivity.
