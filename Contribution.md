@@ -38,14 +38,18 @@ Cluster 1: 25 voxels [Center: -10/20/30]
 ```
 
 ### **b. Experiment Contributions**
-- For each experiment contributing significantly to the cluster:
+Here all experiments are listed that contribute to the respective cluster, determined by a change of the ALE value in that cluster, when the experiment is removed from the analysis.
+- For each experiment contributing significantly to the cluster, the following is reported:
   - **Article Name**: The publication or study name.
   - **Metrics**:
-    - **Sum of Activations**: Total activation within the cluster.
-    - **Average voxel-wise Contribution**: Average ALE contribution per voxel in the cluster.
-    - **Proportional Contribution**: Overall percentagewise contribution, normalized.
-    - **Max Contribution**: Maximum contribution to the cluster activation, normalized.
-  - **Number of Subjects**: Total subjects in the experiment.
+    - **Sum of Activations (SUM)**: Sum of the ALE values across all voxels of the respective cluster for the respective experiment.
+    - **Average voxel-wise Contribution (AVG)**: Average ALE contribution per voxel in the cluster for the respective experiment.
+    - **Proportional Contribution (NORM)**: Overall average contribution of the respective experiment to the ALE value, computed from the
+      ratio of ALE-values at the location of the cluster with and without the experiment in question. A low value indicates that removing this
+      experiment has litte impact on the ALE value, a high number indicates that the score is driven by that experiment.
+    - **Max Contribution (MAX)**: Maximum contribution to the cluster activation, normalized. This indicates how much the respective
+      experiment contributed to the voxel it contributed most.
+  - **Number of Subjects (SUBJ)**: Total subjects in the experiment.
 
 ### Example:
 ```
@@ -53,19 +57,19 @@ Study1        0.123   12.3   25.00   50.00   (40)
 Study2        0.095   10.5   20.00   45.00   (35)
 ```
 
-### **c. Task Contributions**
-- For each task contributing to the cluster:
-  - **Task Name**: Name of the task.
+### **c. Tag Contributions**
+- For each tag contributing to the cluster:
+  - **Tag Name**: Name of the tag.
   - **Metrics**:
-    - **Sum of Activations**: Total activation within the cluster.
-    - **Average voxel-wise Contribution**: Sum of average ALE contribution per voxel in the cluster.
-    - **Proportional Contribution**: Overall percentagewise contribution, normalized.
+    - **Sum of Activations (SUM)**: Total ALE value across all voxels of the cluster for the respective tag.
+    - **Average voxel-wise Contribution (AVG)**: Average ALE contribution per voxel in the cluster for the respective tag.
+    - **Proportional Contribution (NORM)**: Overall percentage-wise contribution of the respective tag, normalized.
 
 ### Example:
 ```
 Task Contributions:
-Task1          0.250   15.5   30.00
-Task2          0.150   10.0   25.00
+Tag1          0.250   15.5   30.00
+Tag2          0.150   10.0   25.00
 ```
 
 ---
