@@ -11,7 +11,7 @@ Here **jackknife analysis**  is used, systematically repeating an ALE meta-analy
    - Conduct the main effect ALE meta-analysis using all \( N \) experiments to identify significant activation patterns.
 
 2. **Iterative Exclusion**:
-  - For each iteration/subsample (default=2500):
+  - For each iteration/subsample (default=2500 but the maximum of unique subsamples that can be created from the dataset):
      - Exclude  k experiments from the dataset.
      - Perform the ALE meta-analysis on the remaining \( N-k \) experiments.
      - Binarize the resulting thresholded map 
@@ -23,5 +23,6 @@ Here **jackknife analysis**  is used, systematically repeating an ALE meta-analy
    - Larger values indicate more robustness
    - A value of 1 indicates that in all subsample analyses the voxel was significant.
 
-Please note that the resulting map should be intepreted depending on k and that k should be selected based on the absolute number of experiments, i.e. the smaller the dataset, the smaller k should be. 
+Please note that the resulting map should be interpreted depending on k and that k should be selected based on the absolute number of experiments, i.e. the smaller the dataset, the smaller k should be. 
+
 ---
