@@ -80,7 +80,7 @@ After computing ALE maps, thresholding methods are applied to control for multip
   - Does not consistently outperform cFWE in ALE settings.
 
 - **Evaluation**:
-  - TFCE performed well in sensitivity tests but did not show significant advantages over cFWE for ALE analyses. It is not recommended as the default due to its high computational cost and marginal benefits.
+  - TFCE performed well in sensitivity tests but did not show significant advantages over cFWE for ALE analyses.
 
 ---
 
@@ -94,9 +94,11 @@ After computing ALE maps, thresholding methods are applied to control for multip
 | **Computational Cost**   | Low                | Moderate                  | High                      |
 
 ---
+## **Update
+With the implementation of predictive modelling of significance thresholding, i.e. cut-off prediction (Frahm et al., 2025), computational costs are negligible.
 
 ## **Recommendation**
 
 Based on sensitivity, computational efficiency, and robustness:
 - **Cluster-Level FWE (cFWE)** is recommended as the **default method** for thresholding in ALE analyses.
-- Use **TFCE** only if the detection of small or subtle effects is critical, and computational resources are not a constraint.
+- Use **TFCE** if the detection of small or subtle effects is critical.
