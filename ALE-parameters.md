@@ -23,8 +23,12 @@ The **Project Folder** section specifies the file paths for key project document
 These parameters control the main ALE analysis settings:
 
 - **`pool_experiments`**  
-  - **Default:** `True`  
-  - **Description:** When enabled, multiple experiments from the same paper are pooled into a single experiment. This helps in cases where individual experiments are not statistically independent.
+  - **Default:** `False`  
+  - **Description:** When enabled, multiple experiments from the same paper are pooled into a single experiment. This helps in cases where individual experiments are not statistically independent. Please note, pooling only makes sense when doing an analysis across all experiments. For example, in a meta-analysis on emotion processing, a study can contribute multiple experiments by reporting coordinates for positive but also negative stimuli. In case you have coded the valence in your experiment_info file and run an analysis across all experiments inluding positive and negative stimuli, studies reporting coordinates of both positive and negative stimuli will be treated as two experiments although they come from the same participant group. Here, enabling pooling_experiments would be useful. However, if two separate analyses with one for positive and another for negative stimuli should be calculated, enabling pooling should not be done.
+
+Please be aware that two rows of the experiment_info file are only treated as the same experiment, when all column values of the two rows are identical. Thus, it is often helpful to only include columns in your experiment_info file,  which are relevant for the analysis. For example, when running two analyses for positive and negative stimuli, only keep the columns of  "Article", "Subjects", "x", "y", "z", "space" and the column that codes the "valence" in the file and remove potential other tags (for example an additional column with information on the specific type of valence, i.e. angry, fearful) that could lead to separation of studies into different experiments.
+
+Often it is therefore necessary to calculate different analyses by using different experiment_info and analysis files.
 
 - **`tfce_enabled`**  
   - **Default:** `True`  
