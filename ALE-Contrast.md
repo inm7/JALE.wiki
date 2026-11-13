@@ -3,6 +3,7 @@
 ---
 
 ## **Introduction**
+
 Activation Likelihood Estimation (ALE) meta-analysis is a statistical method used to determine convergence of brain activity across neuroimaging studies. It is often employed to contrast two datasets (e.g., groups or tasks). Two main approaches for such contrasts include the **Standard ALE Contrast Algorithm** and the **Balanced ALE Contrast Algorithm**. These methods are designed to compare voxel-wise differences in convergence, but they differ in how they handle datasets with unequal sizes.
 Please note: The balanced ALE contrast algorithm is computationally extremely expensive and hasn't been systematically evaluated regarding its ability to account for potential bias due to sample size differences.
 ---
