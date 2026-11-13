@@ -36,21 +36,22 @@ project:
 
 parameters:
   
-  # If enabled pools multiple experiments from same paper into one experiment; Recommended only for "ALL" analyses
-  pool_experiments: False
+  # If enabled pools multiple experiments from same paper into one experiment;
+  pool_experiments: False # Recommended only for "ALL" analyses
 
   # If enabled TFCE is in addition to standard thresholding methods calculated (Frahm et al., 2022)
   tfce_enabled: True
 
-  # If enabled ALE map (and therefore all following maps) will be masked by ICBM 10% GM mask; Recommended: True
-  gm_masking: True
+  # If enabled ALE map (and therefore all following maps) will be masked by ICBM 10% GM mask;
+  gm_masking: True # Recommended: True
 
   # Size of bins used in MA histogram
   bin_steps: 0.0001 # Use and don't change: 0.0001
   
-  # If enabled uses xgboost models to predict cutoffs instead of monte carlo simulation (Frahm et al., 2024); Recommended: True;
-  # If datasetsize>150, Foci of at least one experiment >150 and sample size of at least one experiment >300 --> Please verify the results by calculating the analyses with the traditional permutation procedure
-  cutoff_predict_enabled: True
+  # If enabled uses xgboost models to predict cutoffs instead of monte carlo simulation (Frahm et al., 2024); 
+  # If datasetsize>150, Foci of at least one experiment >150 and sample size of at least one experiment >300:
+  # Please verify the results by calculating the analyses with the traditional permutation procedure
+  cutoff_predict_enabled: True # Recommended: True;
 
   # P-value required for significance
   # !! ONLY IF CUTOFF PREDICT IS DISABLED, OTHERWISE WON'T HAVE EFFECT !!
@@ -65,7 +66,7 @@ parameters:
   monte_carlo_iterations: 5000 # Recommended: 5000
 
   # N subsamples calculated for probabilistic ALE algorithm
-  subsample_n: 2500 # Recommended: 2500 (for smaller datasets only the maximum of unique subsamples is used)
+  subsample_n: 2500 # Recommended: 2500 (for smaller datasets only the max. of unique subsamples is used)
 
   # Iterations used in classic contrast algorithm
   contrast_permutations: 10000 # Recommended: 10000
@@ -76,7 +77,7 @@ parameters:
   # Sub-Iterations used in balanced contrast algorithm
   difference_iterations: 1000 # Recommended: 1000
 
-  # Number of parallel processes used for many different steps in the ALE algorith - maximum depends on your machine
+  # Number of parallel processes used for different steps in the ALE algorithm - depends on your machine
   nprocesses: 2
 
 
