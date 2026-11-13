@@ -48,9 +48,9 @@ parameters:
   # Size of bins used in MA histogram
   bin_steps: 0.0001 # Use and don't change: 0.0001
   
-  # If enabled uses xgboost models to predict cutoffs instead of monte carlo simulation (Frahm et al., 2024); 
-  # If datasetsize>150, Foci of at least one experiment >150 and sample size of at least one experiment >300:
-  # Please verify the results by calculating the analyses with the traditional permutation procedure
+  # If enabled uses xgboost to predict cutoffs instead of monte carlo simulation (Frahm et al., 2024); 
+  # If dataset >150, Foci of one/more experiment >150, sample size of one/more experiment >300:
+  # Please verify the results by calculating the analyses with the traditional permutation
   cutoff_predict_enabled: True # Recommended: True;
 
   # P-value required for significance
