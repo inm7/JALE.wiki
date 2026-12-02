@@ -31,7 +31,7 @@ Please be aware that two rows of the experiment_info file are only treated as th
 Often it is therefore necessary to calculate different analyses by using different experiment_info and analysis files.
 
 - **`tfce_enabled`**   
-  - **Description:** Enables TFCE (Threshold-Free Cluster Enhancement) for multiple comparison correction. (See Frahm et al., 2022 for details.)
+  - **Description:** Enables TFCE (Threshold-Free Cluster Enhancement) for multiple comparison correction (for main effects). (See Frahm et al., 2022 for details.)
 
 - **`gm_masking`**  
   - **Recommendation:** `True`  
@@ -43,19 +43,19 @@ Often it is therefore necessary to calculate different analyses by using differe
 
 - **`cutoff_predict_enabled`**  
   - **Recommended:** `True`  
-  - **Description:** When enabled, xgboost models are used to predict cutoff values instead of relying on monte carlo simulation. (Refer to Frahm et al., 2024.). Importantly, if characteristics of your dataset doesn't correspond to those of the datasets on which the models where trained on (when your dataset is larger than 150 experiments and/or at least one of the experiments includes a sample size larger than 300 and/or at least one of the experiments involves more than 150 foci), please always very your results by analyses that use the traditional permutation procedure (i.e. disabling cutoff_predict)
+  - **Description:** When enabled, xgboost models are used for main-effect analysis to predict cutoff values instead of relying on monte carlo simulation. (Refer to Frahm et al., 2024.). Importantly, if characteristics of your dataset doesn't correspond to those of the datasets on which the models where trained on (when your dataset is larger than 150 experiments and/or at least one of the experiments includes a sample size larger than 300 and/or at least one of the experiments involves more than 150 foci), please always veryify your results by analyses that use the traditional permutation procedure (i.e. disabling cutoff_predict)
 
 - **`significance_threshold`**  
   - **Recommended:** `0.05`  
-  - **Description:** The p-value required for significance. **Important:** This setting only applies if `cutoff_predict_enabled` is disabled.
+  - **Description:** The p-value required for significance. **Important:** For main effect analysis, this setting only applies if `cutoff_predict_enabled` is disabled.
 
 - **`cluster_forming_threshold`**  
   - **Recommended:** `0.001`  
-  - **Description:** Sets the preliminary cluster forming threshold for cluster-level family-wise error correction. **Important:** This is only effective if `cutoff_predict_enabled` is disabled.
+  - **Description:** Sets the preliminary cluster forming threshold for cluster-level family-wise error correction of the main effects. **Important:** This is only effective if `cutoff_predict_enabled` is disabled.
 
 - **`monte_carlo_iterations`**  
   - **Recommended:** `5000`  
-  - **Description:** Number of iterations used for monte-carlo based multiple comparison correction. **Note:** Only applicable when `cutoff_predict_enabled` is disabled.
+  - **Description:** Number of iterations used for monte-carlo based multiple comparison correction, PALE and balanced contrast analysis. **Note:** For main effects, only applicable when `cutoff_predict_enabled` is disabled.
 
 - **`subsample_n`**  
   - **Recommended:** `2500`  
