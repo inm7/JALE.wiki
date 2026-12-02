@@ -67,7 +67,7 @@ Often it is therefore necessary to calculate different analyses by using differe
 
 - **`contrast_correction_method`**   
   - **Options:** `"cFWE"`, `"vFWE"`, `"tfce"`  
-  - **Description:** Determines the correction method for the contrast algorithm.  
+  - **Description:** Determines the correction method of the main effect used for masking the contrast-analysis.  
     - `"cFWE"`: Cluster-level family-wise error correction  
     - `"vFWE"`: Voxel-level family-wise error correction  
     - `"tfce"`: Threshold-Free Cluster Enhancement correction
